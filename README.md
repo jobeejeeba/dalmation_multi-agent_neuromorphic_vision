@@ -74,7 +74,7 @@ print(f"Output mask tensor shape: {prediction_mask.shape}")
 ```
 ```bibtex
 @misc{neuromorphic_dalmatian_vision_2027,
-  author = {Your Name},
+  author = {Joseph Mathews},
   title = {A Neuromorphic Multi-Agent Framework for Perceptual Grouping: Resolving the Dalmatian Image Problem via Biological Visual Streams},
   year = {2027},
   publisher = {GitHub},
